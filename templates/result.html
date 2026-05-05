@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Result</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        .box {
+            border: 2px solid #333;
+            padding: 20px;
+            display: inline-block;
+            border-radius: 10px;
+        }
+
+        h1 {
+            font-size: 36px;
+        }
+
+        .mbti {
+            font-size: 28px;
+            font-weight: bold;
+            margin: 10px 0;
+        }
+
+        .character {
+            font-size: 22px;
+            margin-top: 15px;
+        }
+
+        a {
+            display: block;
+            margin-top: 30px;
+            text-decoration: none;
+            color: blue;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="box">
+
+    <h1>Your Result</h1>
+
+    <div class="mbti">
+        {{ result }}
+    </div>
+</div>
+<div class="box">
+    <p>This character is most like you:</p>
+    <img src="{{ photo_url }}" alt="{{ character }}" width="200">
+    <div class="character">
+        <strong>{{ character }}</strong><br>
+        from <em>{{ work }}</em>
+    </div>
+    <p>{{ character }} is known for being {{ personality }}.</p>
+   
+</div>
+
+<a href="/">Try Again</a>
+
+</body>
+</html>
